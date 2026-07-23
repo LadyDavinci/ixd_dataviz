@@ -1,0 +1,9 @@
+html {
+    background-color: bisque;
+margin-left: 70;
+padding: 30;
+}
+
+svg{
+    border: 4px dotted magenta
+}
